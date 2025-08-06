@@ -1,0 +1,17 @@
+# Lazy.nvim plugin directory
+lazy-lock.json
+
+# LSP logs
+.lsp.log
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Godot host file
+godothost
